@@ -1,0 +1,588 @@
+# zexi 0.4.0
+bedrock-agent_Hello:
+  title: Hello &BRA;
+  title_abbrev: Hello &BRA;
+  synopsis: get started using &BRA;.
+  category: Hello
+  languages:
+    JavaScript:
+      versions:
+        - sdk_version: 3
+          github: javascriptv3/example_code/bedrock-agent
+          excerpts:
+            - description:
+              snippet_files:
+                - javascriptv3/example_code/bedrock-agent/hello.js
+  services:
+    bedrock-agent: {ListAgents, GetAgent}
+
+bedrock-agent_CreateAgent:
+  languages:
+    JavaScript:
+      versions:
+        - sdk_version: 3
+          github: javascriptv3/example_code/bedrock-agent
+          excerpts:
+            - description: Create an agent.
+              snippet_files:
+                - javascriptv3/example_code/bedrock-agent/actions/create-agent.js
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an agent.
+              snippet_tags:
+                - python.example_code.bedrock-agent.CreateAgent
+  services:
+    bedrock-agent: {CreateAgent}
+
+bedrock-agent_CreateAgentActionGroup:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an agent action group.
+              snippet_tags:
+                - python.example_code.bedrock-agent.CreateAgentActionGroup
+  services:
+    bedrock-agent: {CreateAgentActionGroup}
+
+bedrock-agent_CreateAgentAlias:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an agent alias.
+              snippet_tags:
+                - python.example_code.bedrock-agent.CreateAgentAlias
+  services:
+    bedrock-agent: {CreateAgentAlias}
+
+bedrock-agent_DeleteAgent:
+  languages:
+    JavaScript:
+      versions:
+        - sdk_version: 3
+          github: javascriptv3/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an agent.
+              snippet_files:
+                - javascriptv3/example_code/bedrock-agent/actions/delete-agent.js
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an agent.
+              snippet_tags:
+                - python.example_code.bedrock-agent.DeleteAgent
+  services:
+    bedrock-agent: {DeleteAgent}
+
+bedrock-agent_DeleteAgentAlias:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an agent alias.
+              snippet_tags:
+                - python.example_code.bedrock-agent.DeleteAgentAlias
+  services:
+    bedrock-agent: {DeleteAgentAlias}
+
+bedrock-agent_GetAgent:
+  languages:
+    JavaScript:
+      versions:
+        - sdk_version: 3
+          github: javascriptv3/example_code/bedrock-agent
+          excerpts:
+            - description: Get an agent.
+              snippet_files:
+                - javascriptv3/example_code/bedrock-agent/actions/get-agent.js
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Get an agent.
+              snippet_tags:
+                - python.example_code.bedrock-agent.GetAgent
+  services:
+    bedrock-agent: {GetAgent}
+
+bedrock-agent_ListAgents:
+  languages:
+    JavaScript:
+      versions:
+        - sdk_version: 3
+          github: javascriptv3/example_code/bedrock-agent
+          excerpts:
+            - description: List the agents belonging to an account.
+              snippet_files:
+                - javascriptv3/example_code/bedrock-agent/actions/list-agents.js
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List the agents belonging to an account.
+              snippet_tags:
+                - python.example_code.bedrock-agent.ListAgents
+  services:
+    bedrock-agent: {ListAgents}
+
+bedrock-agent_ListAgentActionGroups:
+  languages:
+    JavaScript:
+      versions:
+        - sdk_version: 3
+          github: javascriptv3/example_code/bedrock-agent
+          excerpts:
+            - description: List the action groups for an agent.
+              snippet_files:
+                - javascriptv3/example_code/bedrock-agent/actions/list-agent-action-groups.js
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List the action groups for an agent.
+              snippet_tags:
+                - python.example_code.bedrock-agent.ListAgentActionGroups
+  services:
+    bedrock-agent: {ListAgentActionGroups}
+
+bedrock-agent_ListAgentKnowledgeBases:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List the knowledge bases associated with an agent.
+              snippet_tags:
+                - python.example_code.bedrock-agent.ListAgentKnowledgeBases
+  services:
+    bedrock-agent: {ListAgentKnowledgeBases}
+
+bedrock-agent_PrepareAgent:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Prepare an agent for internal testing.
+              snippet_tags:
+                - python.example_code.bedrock-agent.PrepareAgent
+  services:
+    bedrock-agent: {PrepareAgent}
+
+bedrock-agent_GettingStartedWithBedrockAgents:
+  title: An end-to-end example showing how to create and invoke &BRA; using an &AWS; SDK
+  title_abbrev: Create and invoke an agent
+  synopsis_list:
+    - Create an execution role for the agent.
+    - Create the agent and deploy a DRAFT version.
+    - Create a Lambda function that implements the agent's capabilities.
+    - Create an action group that connects the agent to the Lambda function.
+    - Deploy the fully configured agent.
+    - Invoke the agent with user-provided prompts.
+    - Delete all created resources.
+  category: Scenarios
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create and invoke an agent.
+              snippet_tags:
+                - python.example_code.bedrock-agent.Scenario_GettingStartedBedrockAgents
+  services:
+    bedrock-agent: {CreateAgent, CreateAgentActionGroup, CreateAgentAlias, DeleteAgent, DeleteAgentAlias, GetAgent, ListAgentActionGroups,
+                    ListAgents, ListAgentKnowledgeBases, PrepareAgent}
+
+bedrock-agent_GettingStartedWithBedrockFlows:
+  title: An end-to-end example showing how to create and invoke an Amazon Bedrock flow using an &AWS; SDK
+  title_abbrev: Create and invoke a flow
+  synopsis_list:
+    - Create an execution role for the flow.
+    - Create the flow.
+    - Deploy the fully configured flow.
+    - Invoke the flow with user-provided prompts.
+    - Delete all created resources.
+  category: Scenarios
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Generates a music playlist based on user-specified genre and number of songs.
+              snippet_tags:
+                - python.example_code.bedrock-agent-runtime.Scenario_GettingStartedBedrockFlows
+                - python.example_code.bedrock-agent-runtime.flow_invoke_flow
+                - python.example_code.bedrock-agent-runtime.run_playlist_flow
+                - python.example_code.bedrock-agent-runtime.Scenario_GettingStartedBedrockFlows_iam_role
+
+  services:
+    bedrock-agent: {CreateFlow, CreateFlowAlias, CreateFlowVersion, DeleteFlow, DeleteFlowVersion, DeleteFlowAlias, GetFlow, GetFlowAlias,
+                    GetFlowVersion, PrepareFlow}
+    bedrock-agent-runtime: {InvokeFlow}
+
+bedrock-agent_CreateFlow:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.create_flow
+  services:
+    bedrock-agent: {CreateFlow}
+
+bedrock-agent_PrepareFlow:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Prepare an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.prepare_flow
+  services:
+    bedrock-agent: {PrepareFlow}
+
+bedrock-agent_UpdateFlow:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Update an Amazon Bedrock Flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.update_flow
+  services:
+    bedrock-agent: {UpdateFlow}
+
+bedrock-agent_DeleteFlow:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.delete_flow
+  services:
+    bedrock-agent: {DeleteFlow}
+
+bedrock-agent_GetFlow:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Get an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.get_flow
+  services:
+    bedrock-agent: {GetFlow}
+
+bedrock-agent_ListFlows:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List Amazon Bedrock flows.
+              snippet_tags:
+                - python.example_code.bedrock-agent.list_flows
+
+  services:
+    bedrock-agent: {ListFlows}
+
+bedrock-agent_CreateFlowAlias:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an alias for an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.create_flow_alias
+
+  services:
+    bedrock-agent: {CreateFlowAlias}
+
+bedrock-agent_UpdateFlowAlias:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Update an alias for an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.update_flow_alias
+
+  services:
+    bedrock-agent: {UpdateFlowAlias}
+
+bedrock-agent_DeleteFlowAlias:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an alias for an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.delete_flow_alias
+
+  services:
+    bedrock-agent: {DeleteFlowAlias}
+
+bedrock-agent_ListFlowAliases:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List the aliases for an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.list_flow_aliases
+
+  services:
+    bedrock-agent: {ListFlowAliases}
+
+bedrock-agent_CreateFlowVersion:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create a version of an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.create_flow_version
+
+  services:
+    bedrock-agent: {CreateFlowVersion}
+
+bedrock-agent_GetFlowVersion:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Get a version of an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.get_flow_version
+
+  services:
+    bedrock-agent: {GetFlowVersion}
+
+bedrock-agent_DeleteFlowVersion:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete a version of an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.delete_flow_version
+
+  services:
+    bedrock-agent: {DeleteFlowVersion}
+
+bedrock-agent_ListFlowVersions:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List the versions of an Amazon Bedrock flow.
+              snippet_tags:
+                - python.example_code.bedrock-agent.list_flow_versions
+
+  services:
+    bedrock-agent: {ListFlowVersions}
+
+bedrock-agent_CreatePrompt:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an Amazon Bedrock managed prompt.
+              snippet_tags:
+                - python.example_code.bedrock.create_prompt
+
+  services:
+    bedrock-agent: {CreatePrompt}
+
+bedrock-agent_CreatePromptVersion:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create a version of an Amazon Bedrock managed prompt.
+              snippet_tags:
+                - python.example_code.bedrock.create_prompt_version
+
+  services:
+    bedrock-agent: {CreatePromptVersion}
+
+bedrock-agent_GetPrompt:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Get an Amazon Bedrock managed prompt.
+              snippet_tags:
+                - python.example_code.bedrock.get_prompt
+
+  services:
+    bedrock-agent: {GetPrompt}
+
+bedrock-agent_DeletePrompt:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an Amazon Bedrock managed prompt.
+              snippet_tags:
+                - python.example_code.bedrock.delete_prompt
+
+  services:
+    bedrock-agent: {DeletePrompt}
+
+bedrock-agent_ListPrompts:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List Amazon Bedrock managed prompts.
+              snippet_tags:
+                - python.example_code.bedrock.list_prompts
+
+  services:
+    bedrock-agent: {ListPrompts}
+    
+bedrock-agent_GettingStartedWithBedrockPrompts:
+  title: An end-to-end example showing how to create and invoke Amazon Bedrock managed prompts using an &AWS; SDK
+  title_abbrev: Create and invoke a managed prompt
+  synopsis_list:
+    - Create a managed prompt.
+    - Create a version of the prompt.
+    - Invoke the prompt using the version.
+    - Clean up resources (optional).
+  category: Scenarios
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create and invoke a managed prompt.
+              snippet_tags:
+                - python.example_code.bedrock-agent-runtime.Scenario_GettingStartedBedrockManagedPrompts
+  services:
+    bedrock-agent: {CreatePrompt, CreatePromptVersion, DeletePrompt}
+    bedrock-runtime: {Converse}
+
+bedrock-agent_CreateKnowledgeBase:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Create an Amazon Bedrock knowledge base.
+              snippet_tags:
+                - python.example_code.bedrock-agent.create_knowledge_base
+  services:
+    bedrock-agent: {CreateKnowledgeBase}
+
+bedrock-agent_GetKnowledgeBase:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Get an Amazon Bedrock knowledge base.
+              snippet_tags:
+                - python.example_code.bedrock-agent.get_knowledge_base
+  services:
+    bedrock-agent: {GetKnowledgeBase}
+
+bedrock-agent_UpdateKnowledgeBase:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Update an Amazon Bedrock knowledge base.
+              snippet_tags:
+                - python.example_code.bedrock-agent.update_knowledge_base
+  services:
+    bedrock-agent: {UpdateKnowledgeBase}
+
+bedrock-agent_DeleteKnowledgeBase:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: Delete an Amazon Bedrock knowledge base.
+              snippet_tags:
+                - python.example_code.bedrock-agent.delete_knowledge_base
+  services:
+    bedrock-agent: {DeleteKnowledgeBase}
+
+bedrock-agent_ListKnowledgeBases:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/bedrock-agent
+          excerpts:
+            - description: List Amazon Bedrock knowledge Bases.
+              snippet_tags:
+                - python.example_code.bedrock-agent.list_knowledge_bases
+  services:
+    bedrock-agent: {ListKnowledgeBases}    

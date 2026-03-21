@@ -1,0 +1,583 @@
+sesv2_CreateContactList:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.create_contact_list
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.CreateContactList
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - ses.rust.create-contact-list
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.CreateContactList
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.CreateContactList
+  services:
+    sesv2: {CreateContactList}
+sesv2_CreateContact:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.create_contact
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.CreateContact
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              snippet_tags:
+                - ses.rust.create-contact
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.CreateContact
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.CreateContact
+  services:
+    sesv2: {CreateContact}
+sesv2_GetEmailIdentity:
+  languages:
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description: Determines whether an email address has been verified.
+              snippet_tags:
+                - ses.rust.is-email-verified
+  services:
+    sesv2: {GetEmailIdentity}
+sesv2_ListContactLists:
+  languages:
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              snippet_tags:
+                - ses.rust.list-contact-lists
+  services:
+    sesv2: {ListContactLists}
+sesv2_ListContacts:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.list_contacts
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.ListContacts
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              snippet_tags:
+                - ses.rust.list-contacts
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.ListContacts
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.ListContacts
+  services:
+    sesv2: {ListContacts}
+sesv2_SendEmail:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description: Sends a message.
+              genai: most
+              snippet_tags:
+                - se2.abapv1.send_email
+            - description: Sends a message using a template.
+              genai: most
+              snippet_tags:
+                - se2.abapv1.send_email_template
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.SendEmail
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description: Sends a message.
+              snippet_tags:
+                - ses.java2.sendmessage.sesv2.main
+            - description: Sends a message using a template.
+              snippet_tags:
+                - sesv2.java2.newsletter.SendEmail.template
+            - description: Sends a message with header information.
+              snippet_tags:
+                - ses.java2.send.header.sesv2.main  
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description: Sends a message to all members of the contact list.
+              snippet_tags:
+                - ses.rust.send-email
+            - description: Sends a message to all members of the contact list using a template.
+              snippet_tags:
+                - sesv2.rust.send-email.template
+    Ruby:
+      versions:
+        - sdk_version: 3
+          github: ruby/example_code/ses/v2
+          sdkguide:
+          excerpts:
+            - description:
+              snippet_tags:
+                - ruby.example_code.ses.v2.send_email
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description: Sends a message to all members of the contact list.
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.SendEmail.simple
+            - description: Sends a message to all members of the contact list using a template.
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.SendEmail.template
+  services:
+    sesv2: {SendEmail}
+sesv2_CreateEmailIdentity:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.create_email_identity
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.CreateEmailIdentity
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.CreateEmailIdentity
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.CreateEmailIdentity
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.rust.create-email-identity
+  services:
+    sesv2: {CreateEmailIdentity}
+sesv2_CreateEmailTemplate:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.create_email_template
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.CreateEmailTemplate
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.CreateEmailTemplate
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.CreateEmailTemplate
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.rust.create-email-template
+  services:
+    sesv2: {CreateEmailTemplate}
+sesv2_DeleteContactList:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.delete_contact_list
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.DeleteContactList
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.DeleteContactList
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.DeleteContactList
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.rust.delete-contact-list
+  services:
+    sesv2: {DeleteContactList}
+sesv2_DeleteEmailIdentity:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.delete_email_identity
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.DeleteEmailIdentity
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.DeleteEmailIdentity
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.DeleteEmailIdentity
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.rust.delete-email-identity
+  services:
+    sesv2: {DeleteEmailIdentity}
+sesv2_DeleteEmailTemplate:
+  languages:
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/se2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - se2.abapv1.delete_email_template
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper.DeleteEmailTemplate
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.DeleteEmailTemplate
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.DeleteEmailTemplate
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.rust.delete-email-template
+  services:
+    sesv2: {DeleteEmailTemplate}
+sesv2_NewsletterWorkflow:
+  title: A complete &SESv2; Newsletter scenario using an &AWS; SDK
+  title_abbrev: Newsletter scenario
+  synopsis: run the &SESv2; newsletter scenario.
+  category: Scenarios
+  languages:
+    .NET:
+      versions:
+        - sdk_version: 3
+          github: dotnetv3/SESv2
+          excerpts:
+            - description: Run the scenario.
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.NewsletterWorkflow
+            - description: Wrapper for service operations.
+              genai: most
+              snippet_tags:
+                - SESWorkflow.dotnetv3.SESv2Wrapper
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.java2.newsletter.CreateContactList
+                - sesv2.java2.newsletter.CreateContact
+                - sesv2.java2.newsletter.ListContacts
+                - sesv2.java2.newsletter.SendEmail.template
+                - sesv2.java2.newsletter.CreateEmailIdentity
+                - sesv2.java2.newsletter.CreateEmailTemplate
+                - sesv2.java2.newsletter.DeleteContactList
+                - sesv2.java2.newsletter.DeleteEmailIdentity
+                - sesv2.java2.newsletter.DeleteEmailTemplate
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/sesv2
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - python.example_code.sesv2.SESv2Workflow.main
+                - python.example_code.sesv2.SESv2Workflow.decl
+                - python.example_code.sesv2.CreateContactList
+                - python.example_code.sesv2.CreateContact
+                - python.example_code.sesv2.ListContacts
+                - python.example_code.sesv2.SendEmail.simple
+                - python.example_code.sesv2.SendEmail.template
+                - python.example_code.sesv2.CreateEmailIdentity
+                - python.example_code.sesv2.CreateEmailTemplate
+                - python.example_code.sesv2.DeleteContactList
+                - python.example_code.sesv2.DeleteEmailIdentity
+                - python.example_code.sesv2.DeleteEmailTemplate
+    Rust:
+      versions:
+        - sdk_version: 1
+          github: rustv1/examples/ses
+          excerpts:
+            - description:
+              genai: most
+              snippet_tags:
+                - sesv2.rust.create-contact-list
+                - sesv2.rust.create-contact
+                - sesv2.rust.list-contacts
+                - sesv2.rust.send-email.template
+                - sesv2.rust.create-email-identity
+                - sesv2.rust.create-email-template
+                - sesv2.rust.delete-contact-list
+                - sesv2.rust.delete-email-identity
+                - sesv2.rust.delete-email-template
+  services:
+    sesv2: {CreateContactList, CreateContact, ListContacts, SendEmail.simple, SendEmail.template, CreateEmailIdentity, CreateEmailTemplate,
+            DeleteContactList, DeleteEmailIdentity, DeleteEmailTemplate}

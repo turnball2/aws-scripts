@@ -1,0 +1,292 @@
+# zexi 0.4.0
+healthlake_CreateFHIRDatastore:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.CreateFHIRDatastore
+            - description: >
+                The following code shows an example of parameters for a SMART on
+                FHIR-enabled HealthLake data store.
+              snippet_tags:
+                - python.example_code.healthlake.CreateFHIRDatastore.smart
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.create_fhir_datastore
+  services:
+    healthlake: {CreateFHIRDatastore}
+healthlake_DescribeFHIRDatastore:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.DescribeFHIRDatastore
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.describe_fhir_datastore
+  services:
+    healthlake: {DescribeFHIRDatastore}
+healthlake_ListFHIRDatastores:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.ListFHIRDatastores
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.list_fhir_datastores
+  services:
+    healthlake: {ListFHIRDatastores}
+healthlake_DeleteFHIRDatastore:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.DeleteFHIRDatastore
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.delete_fhir_datastore
+  services:
+    healthlake: {DeleteFHIRDatastore}
+healthlake_StartFHIRImportJob:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.StartFHIRImportJob
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.start_fhir_import_job
+  services:
+    healthlake: {StartFHIRImportJob}
+healthlake_DescribeFHIRImportJob:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.DescribeFHIRImportJob
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.describe_fhir_import_job
+  services:
+    healthlake: {DescribeFHIRImportJob}
+healthlake_ListFHIRImportJobs:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.ListFHIRImportJobs
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.list_fhir_import_jobs
+  services:
+    healthlake: {ListFHIRImportJobs}
+healthlake_StartFHIRExportJob:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.StartFHIRExportJob
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.start_fhir_export_job
+  services:
+    healthlake: {StartFHIRExportJob}
+healthlake_DescribeFHIRExportJob:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.DescribeFHIRExportJob
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.describe_fhir_export_job
+  services:
+    healthlake: {DescribeFHIRExportJob}
+healthlake_ListFHIRExportJobs:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.ListFHIRExportJobs
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.list_fhir_export_jobs
+  services:
+    healthlake: {ListFHIRExportJobs}
+healthlake_TagResource:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.TagResource
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.tag_resource
+  services:
+    healthlake: {TagResource}
+healthlake_ListTagsForResource:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.ListTagsForResource
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.list_tags_for_resource
+  services:
+    healthlake: {ListTagsForResource}
+healthlake_UntagResource:
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/healthlake
+          github_note_at_bottom: true
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.healthlake.HealthLakeWrapper.decl
+                - python.example_code.healthlake.UntagResource
+    SAP ABAP:
+      versions:
+        - sdk_version: 1
+          github: sap-abap/services/hll
+          excerpts:
+            - description:
+              snippet_tags:
+                - hll.abapv1.untag_resource
+  services:
+    healthlake: {UntagResource}
