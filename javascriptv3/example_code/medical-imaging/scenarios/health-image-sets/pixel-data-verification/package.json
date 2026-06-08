@@ -10,6 +10,6 @@
     "crc-32": "^1.2.2"
   },
   "devDependencies": {
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.8"
   }
 }
