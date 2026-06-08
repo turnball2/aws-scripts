@@ -12,6 +12,6 @@
   "type": "module",
   "devDependencies": {
     "@aws-sdk/client-sqs": "^3.382.0",
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.8"
   }
 }

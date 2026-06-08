@@ -15,6 +15,6 @@
   },
   "type": "module",
   "devDependencies": {
-    "vitest": "^2.0.4"
+    "vitest": "^4.1.8"
   }
 }
