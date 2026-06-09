@@ -19,7 +19,7 @@
     "@types/tar-stream": "^2.2.2",
     "@types/uuid": "^9.0.1",
     "rollup": "^3.23.0",
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.8"
   },
   "dependencies": {
     "@aws-sdk/client-sns": "^3.342.0",
