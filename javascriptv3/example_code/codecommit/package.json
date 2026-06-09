@@ -12,6 +12,6 @@
     "@aws-sdk/client-codecommit": "^3.427.0"
   },
   "devDependencies": {
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.8"
   }
 }
