@@ -14,6 +14,6 @@
     "integration-test": "vitest run integration --reporter=junit --outputFile=test_results/cloudwatchevents-test-results.junit.xml"
   },
   "devDependencies": {
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.8"
   }
 }
